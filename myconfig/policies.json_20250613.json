@@ -1,0 +1,84 @@
+{
+  "policies": {
+    "Cookies": {
+      "Behavior": "limit-foreign",
+      "BehaviorPrivateBrowsing": "reject-foreign"
+    },
+    "AppAutoUpdate": true,
+    "DisabledCiphers": {
+      "TLS_DHE_RSA_WITH_AES_128_CBC_SHA": true,
+      "TLS_DHE_RSA_WITH_AES_256_CBC_SHA": true,
+      "TLS_RSA_WITH_AES_128_CBC_SHA": true,
+      "TLS_RSA_WITH_AES_256_CBC_SHA": true,
+      "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256": true,
+      "TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256": true,
+      "TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA": true,
+      "TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA": true,
+      "TLS_RSA_WITH_3DES_EDE_CBC_SHA": true,
+      "TLS_RSA_WITH_AES_128_GCM_SHA256": true,
+      "TLS_RSA_WITH_AES_256_GCM_SHA384": true
+    },
+    "DisableDefaultBrowserAgent": true,
+    "DisableFirefoxStudies": true,
+    "DisablePocket": true,
+    "DisableTelemetry": true,
+    "DNSOverHTTPS": {
+      "Enabled":  true,
+      "ProviderURL": "https://doh.dns.sb/dns-query",
+      "Locked": true,
+      "Fallback": false
+    },
+    "EnableTrackingProtection": {
+      "Value": true,
+      "Locked": true,
+      "Cryptomining": true,
+      "Fingerprinting": true,
+      "EmailTracking": true
+    },
+    "FirefoxSuggest": {
+      "WebSuggestions": false,
+      "SponsoredSuggestions": false,
+      "ImproveSuggest": false,
+      "Locked": true
+    },
+    "HttpsOnlyMode": "force_enabled",
+    "NetworkPrediction": false,
+    "OfferToSaveLogins": false,
+    "PasswordManagerEnabled": false,
+    "Camera": {
+        "BlockNewRequests": true,
+        "Locked": true
+      },
+      "Microphone": {
+        "BlockNewRequests": true,
+        "Locked": true
+      },
+      "Location": {
+        "BlockNewRequests": true,
+        "Locked": true
+      },
+      "Notifications": {
+        "BlockNewRequests": true,
+        "Locked": true
+      },
+      "Autoplay": {
+        "Default": "block-audio",
+        "Locked": true
+      },
+    "PostQuantumKeyAgreementEnabled": true,
+    "Preferences": {
+      "Not sure how to confiugre and there are too many configurations to go trhough right now 20250613": "Need To Configure"
+    },
+    "PromptForDownloadLocation": true,
+    "Proxy": {
+      "Mode": "none",
+      "Locked": true
+    },
+    "SearchSuggestEnabled": false,
+    "SkipTermsOfUse": true,
+    "SSLVersionMax": "tls1.3",
+    "SSLVersionMin": "tls1.3",
+    "StartDownloadsInTempDirectory": false
+  }
+
+}
